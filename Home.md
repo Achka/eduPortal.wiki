@@ -8,3 +8,4 @@ The documentation files related to this project will be shared here.
 4. Mock-ups -> https://drive.google.com/drive/folders/17lj6afW602mlmZVEb5JqWjVAX8XNCNM8?usp=sharing
 5. DB diagram (initial version) -> https://drive.google.com/file/d/1y6pFOLq2E3PmIuKPjKF4WQEyeVxQEqKp/view?usp=sharing
 6. Project Architecture Diagram (includes technologies description) -> https://drive.google.com/open?id=1Qrz3kKVp6Z7VMYJ9XUqACmLbd_RpTZs3
+7. UML class diagram -> https://drive.google.com/file/d/1IyVzb7d4PYgcWy-nLHvpGATEpccVPy8W/view
