@@ -12,5 +12,5 @@ The documentation files related to this project will be shared here.
 8. (Bohdan): Test cases -> https://drive.google.com/open?id=1bJxaUF-R6f5H2JOVce4Mtc14TjTmsLWtAUDBQq_cDIQ
 9. (Anna): Project designs - Clickable prototype created in Invision (used mock-ups(4)) -> https://anna781306.invisionapp.com/overview/EduPortal-ckb9t64s601c3017ll6supsb8/screens
 10. (Bohdan): CI/CD configuration
-11. (Bohdan and Andriana): Project back-end initial set up and development
+11. (Bohdan and Andriana): Project back-end initial set up and development (API, functionality)
 12. (Anna): Project front-end initial set up and development
