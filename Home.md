@@ -10,3 +10,4 @@ The documentation files related to this project will be shared here.
 6. Project Architecture Diagram (includes technologies description) -> https://drive.google.com/open?id=1Qrz3kKVp6Z7VMYJ9XUqACmLbd_RpTZs3
 7. UML class diagram -> https://drive.google.com/file/d/1IyVzb7d4PYgcWy-nLHvpGATEpccVPy8W/view
 8. Test cases -> https://drive.google.com/open?id=1bJxaUF-R6f5H2JOVce4Mtc14TjTmsLWtAUDBQq_cDIQ
+9. Project designs - Clickable prototype created in Invision (used mock-ups(4)) -> https://anna781306.invisionapp.com/overview/EduPortal-ckb9t64s601c3017ll6supsb8/screens
